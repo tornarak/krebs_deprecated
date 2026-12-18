@@ -1,0 +1,29 @@
+/.ccls-cache
+/target/*
+*.iml
+
+# C++ project
+
+/CppComponent/.vs
+/CppComponent/Debug
+/CppComponent/Release
+/CppComponent/CppComponent/Debug
+/CppComponent/CppComponent/Release
+cpp_component
+
+# VS 2017 junk
+
+*.exe
+*.ilk
+*.tlog
+*.obj
+*.pdb
+*.db
+*.log
+*.iobj
+*.pch
+*.ipch
+*.ipdb
+*.suo
+*.idb
+*.opendb

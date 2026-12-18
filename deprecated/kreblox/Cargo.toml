@@ -1,0 +1,16 @@
+[package]
+name = "kreblox"
+version = "1.0.0"
+authors = ["krebs dev"]
+edition = "2018"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+nalgebra = "0.19.0"
+nalgebra-glm = "0.5.0"
+rayon = "1.3.0"
+serde = { version = "1.0.104", features = ["derive"] }
+
+libkrebs = { path = "../libkrebs" }
+yeet_engine = { path = "../yeet_engine" }

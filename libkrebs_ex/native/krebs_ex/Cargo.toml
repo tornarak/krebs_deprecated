@@ -1,0 +1,17 @@
+[package]
+name = "krebs_ex"
+version = "0.1.0"
+authors = []
+edition = "2018"
+
+[lib]
+name = "krebs_ex"
+path = "src/lib.rs"
+crate-type = ["dylib"]
+
+[dependencies]
+rustler = "0.22.0-rc.0"
+lazy_static = "1.0"
+
+libkrebs = { path = "../../../libkrebs" }
+yeet_engine = { path = "../../../yeet_engine" }

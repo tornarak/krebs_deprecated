@@ -1,0 +1,10 @@
+[package]
+name = "assault_krebs"
+version = "1.0.0"
+authors = ["krebs dev"]
+edition = "2018"
+
+[dependencies]
+
+libkrebs = { path = "../libkrebs" }
+winapi = { version = "0.3", features = ["errhandlingapi", "impl-default", "handleapi", "memoryapi", "processthreadsapi", "psapi", "sysinfoapi", "winuser"] }

@@ -1,0 +1,10 @@
+target/
+_build/
+deps/
+*.ez
+**/priv/native/*.so
+**/priv/native/*.dll
+**/priv/native/*.dylib
+bin/
+obj/
+.vs/
